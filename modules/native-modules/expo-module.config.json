@@ -1,0 +1,11 @@
+{
+  "platforms": ["android"],
+  "android": {
+    "modules": [
+      "com.waterreminder.modules.DndBypassModule",
+      "com.waterreminder.modules.SoundPickerModule",
+      "com.waterreminder.modules.WidgetBridgeModule",
+      "com.waterreminder.modules.ChannelHelper"
+    ]
+  }
+}
